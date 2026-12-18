@@ -9,7 +9,7 @@
 - Children have no accounts: they are profiles managed by a responsible adult. No ads, data stored in the EU.
 - Pricing: free plan (1 club, up to 6 members, up to 60 books and 1 shelf per library); Club plan €29.99/year or €2.99/month (up to 40 members, 30-day trial when creating the first club), paid by the organiser, free for every member; Personal plan €14.99/year or €1.99/month.
 - Bookshops and organisations: one seat-based plan for all their clubs (25 readers from €4.99/month or €49.99/year, 50 readers €7.99/month or €79.99/year, 150 readers €17.99/month or €179.99/year, 500 readers on request), with a 30-day trial and no card required. Schools: a school licence, free in the 2026-27 school year for pilot schools.
-- App languages: Catalan, Spanish and English built in; French, Portuguese, Italian, Basque and Galician downloaded on demand. The website is also available in French, German, Basque and Galician.
+- App languages: Catalan, Spanish and English built in; French, Portuguese, Italian, Basque and Galician downloaded on demand. The website is also available in French, German, Italian, Portuguese, Basque and Galician.
 - LectoClub does not sell, lend out or distribute books itself.
 
 ## Pages
@@ -19,6 +19,8 @@
 - [Home (English)](https://lectoclub.net/en/)
 - [Home (French)](https://lectoclub.net/fr/)
 - [Home (German)](https://lectoclub.net/de/)
+- [Home (Italian)](https://lectoclub.net/it/)
+- [Home (Portuguese)](https://lectoclub.net/pt/)
 - [Home (Basque)](https://lectoclub.net/eu/)
 - [Home (Galician)](https://lectoclub.net/gl/)
 - [For schools](https://lectoclub.net/en/schools/)
