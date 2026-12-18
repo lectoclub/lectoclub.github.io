@@ -15,6 +15,7 @@
 - [Home (Catalan)](https://lectoclub.net/ca/)
 - [Home (Spanish)](https://lectoclub.net/es/)
 - [Home (English)](https://lectoclub.net/en/)
+- [Home (German)](https://lectoclub.net/de/)
 - [For bookshops (Catalan)](https://lectoclub.net/ca/llibreries/)
 - [For bookshops (English)](https://lectoclub.net/en/bookshops/)
 - [Privacy policy](https://lectoclub.net/en/privacy/)
