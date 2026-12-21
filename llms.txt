@@ -1,6 +1,6 @@
 # LectoClub
 
-> LectoClub is a mobile app (iOS and Android) that turns the physical books members already own into a shared library for a club: a school class, a reading group or a bookshop's reading club. It is made by ArnoHealth S.L. (onmedic), Barcelona.
+> LectoClub is a mobile app (iOS and Android) that turns the physical books members already own into a shared library for a club: a school class, a reading group or a bookshop's reading club. It is made by [onmedic](https://onmedic.com/), Barcelona.
 
 - Members register physical copies (by ISBN or by hand) and choose which clubs to share them with. Each copy is separate.
 - Loans with due dates, renewals and waiting lists; QR bookplates; reading diary and an end-of-year reading certificate for children.
